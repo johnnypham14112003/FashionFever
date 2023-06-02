@@ -1,0 +1,9 @@
+# prj301-se1726-08
+
+# 1.Requirement:
+- Name: Destiny Match.
+- Purpose: provides users a place with the ability to connect, find a lover, a life partner based on each person's interests and personality.
+- Users: man, woman, LGBT, people over 18 years old.
+-	Features: Login, edit profile, chat online, Multi-language translation, search.
+# 2.Wireframe or screenshots of the system
+
