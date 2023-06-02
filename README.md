@@ -16,7 +16,7 @@
 ![About](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/a558ecf8-5890-4512-ae79-9193390dc2fb)
 ### +Member:
 ![Membership](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/8d1a4e07-dad9-4538-b2a5-7264fbbb7d86)
-### +FQAs:
+### +FAQs:
 ![FAQs](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/280f22fe-500d-404a-8dd6-4b176b335a8e)
 ### +Login:
 ![Login](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/4f25d271-5212-4328-b254-a85e1a616709)
