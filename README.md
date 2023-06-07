@@ -12,7 +12,15 @@
 
 ## Wireframe: 
 ### +Home: 
+![home](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/eb512191-a86f-4991-94c9-205eb19e2097)
 
+### +Cart
+
+### +About
+
+### +Shopping
+
+### +Seller Management
 
 # 3.Database design (Not yet)
 
