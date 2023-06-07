@@ -14,13 +14,18 @@
 ### +Home: 
 ![home](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/eb512191-a86f-4991-94c9-205eb19e2097)
 
+### +Login
+
 ### +Cart
 
 ### +About
 
 ### +Shopping
+![shopping](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/742690dd-56f7-415a-81c6-60e267cba74c)
 
-### +Seller Management
+### +Product Management
+
+### Manage order
 
 # 3.Database design (Not yet)
 
