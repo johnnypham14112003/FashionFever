@@ -8,7 +8,9 @@
 
 # 2.Wireframe or screenshots of the system (Updating)
 ## Sitemap:
-![shopSiteMap](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/b4831c40-0dd8-4400-a88e-f00a70b6d374)
+![shopSiteMap](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/1d197868-ba7c-44f3-9bf5-6ecad3abec85)
+
+----------------------------------------------------------------------------
 
 ## Wireframe: 
 ### +Home: 
