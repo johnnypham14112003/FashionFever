@@ -19,11 +19,13 @@
 ### +Cart
 
 ### +About
+![about](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/2951e145-49d6-4871-a10b-4761d9a8f817)
 
 ### +Shopping
 ![shopping](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/742690dd-56f7-415a-81c6-60e267cba74c)
 
 ### +Product Management
+![manageProduct](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/00c3f7b5-f749-4757-921c-e6af44072817)
 
 ### Manage order
 
