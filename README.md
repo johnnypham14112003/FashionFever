@@ -6,7 +6,7 @@
 - Users: man, woman, everyone.
 -	Features: Login, search product, cart, manage product, manage order.
 
-# 2.Wireframe or screenshots of the system (Updating)
+# 2.Wireframe or screenshots of the system (Done)
 ## Sitemap:
 ![shopSiteMap](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/1d197868-ba7c-44f3-9bf5-6ecad3abec85)
 
@@ -19,6 +19,7 @@
 ======================================================================================
 
 ### +Login
+![login](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/e0ef050a-3abd-430f-b616-f24fecd856b9)
 
 ======================================================================================
 
@@ -33,6 +34,7 @@
 ======================================================================================
 
 ### +Cart
+![bag](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/d5651aec-7c85-4ac5-bc78-e6f9948207c7)
 
 ======================================================================================
 
