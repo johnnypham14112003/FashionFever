@@ -14,7 +14,7 @@
 
 ## Wireframe: 
 ### +Home: 
-![home](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/eb512191-a86f-4991-94c9-205eb19e2097)
+![home1](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/cd61f622-81cb-4cb3-9dfa-47ea1ef31aad)
 
 ======================================================================================
 
@@ -28,8 +28,8 @@
 
 ======================================================================================
 
-### +Shopping
-![shopping](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/742690dd-56f7-415a-81c6-60e267cba74c)
+### +Categories
+![categories](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/8a00b232-9e64-4b2b-b8a7-ca135897fbb9)
 
 ======================================================================================
 
