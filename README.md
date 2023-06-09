@@ -50,7 +50,7 @@
 
 -------------------------------------------------------------------------------------
 
-# 3.Database design (Not yet)
+# 3.Database design (Done)
 ![ERD_prj301](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/f7be599b-b282-4db5-99f6-0e3bdaa5a864)
 
 # 4.System design  (Not yet)
