@@ -4,7 +4,7 @@
 - Name: FashionFever.
 - Purpose: provide a place for people to consult and shop for new, strange, and fashionable outfits.
 - Users: man, woman, everyone.
--	Features: Login, search product, cart, manage product, manage order.
+-	Features: Login,upload product from Database to website, show Categories, search product, cart, manage product, manage order.
 
 # 2.Wireframe or screenshots of the system (Done)
 ## Sitemap:
