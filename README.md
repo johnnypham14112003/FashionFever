@@ -1,12 +1,12 @@
 # prj301-se1726-08
 
-# 1.Requirement (Done)
+# 1.Requirement
 - Name: FashionFever.
 - Purpose: provide a place for people to consult and shop for new, strange, and fashionable outfits.
 - Users: man, woman, everyone.
 -	Features: Login,upload product from Database to website, show Categories, search product, cart, manage product, manage order.
 
-# 2.Wireframe or screenshots of the system (Done)
+# 2.Wireframe or screenshots of the system
 ## Sitemap:
 ![shopSiteMap](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/1d197868-ba7c-44f3-9bf5-6ecad3abec85)
 
