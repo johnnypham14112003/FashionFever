@@ -52,7 +52,7 @@
 
 # 3.Database design (Done)
 ## ERD:
-![Screenshot 2023-06-11 ddsadasdsa](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/344e3938-59ca-49e9-9ee6-1bacc95e0a34)
+![ppp](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/7b99e494-47bb-4a45-8923-45c5fd9c93ea)
 
 ======================================================================================
 
