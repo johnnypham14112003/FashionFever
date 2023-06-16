@@ -1,5 +1,8 @@
 # prj301-se1726-08
-
+# Member: 
+- Lê Nguyễn Hoàng Phúc 
+- Phạm Huy Hoàng
+- Đoàn Võ Xuân Thư
 # 1.Requirement
 - Name: FashionFever.
 - Purpose: provide a place for people to consult and shop for new, strange, and fashionable outfits.
