@@ -4,41 +4,35 @@
 - Phạm Huy Hoàng
 - Đoàn Võ Xuân Thư
 # 1.Requirement:
-1 User Registration and Login:
-   •	Users should be able to create an account and register with FashionFever.
-   •	Users should be able to log in to their accounts with their credentials.
-2 User Profile:
-   •	Users should have a profile page where they can manage their personal information, such as name, address, and contact details.
-   •	Users should be able to update their profile information.
-3 Product Database:
-   •	There should be a database to store information about products available on FashionFever.
-   •	The database should include details such as product name, description, price, category, and image.
-   •	Admins should have the ability to upload new products to the database.
-4 Product Categories:
-   •	The website should display different categories of products, such as clothing, accessories, footwear, etc.
-   •	Users should be able to browse products by category.
-5 Product Search:
-   •	Users should have the option to search for products using keywords or filters.
-   •	The search results should display relevant products based on the user's input.
-6 Product Management:
-   •	Admins should have the ability to manage products in the database.
-   •	They should be able to add, edit, and delete product information.
-7 Shopping Cart:
-   •	Users should be able to add products to their shopping cart.
-   •	They should be able to view the contents of their cart and update the quantities or remove items.
-8 Order Management:
-   •	Users should be able to place orders for the products in their shopping cart.
-   •	Admins should have the ability to manage and process orders.
-   •	Users should receive order confirmation and updates via email or notifications.
-9 Payment:
-   •	Users should be able to make payments for their orders.
-   •	The website should integrate a secure payment gateway to handle online transactions.
-
-# Feature:
-- Login
-- Contact
-- upload product from Database to website
-- show Categories, search product, manage product, manage order,add to cart,payment.
+## 1.User Registration and Login:
+- Users should be able to create an account and register with FashionFever.
+- Users should be able to log in to their accounts with their credentials.
+## 2.User Profile:
+- Users should have a profile page where they can manage their personal information, such as name, address, and contact details.
+- Users should be able to update their profile information.
+## 3.Product Database:
+- There should be a database to store information about products available on FashionFever.
+- The database should include details such as product name, description, price, category, and image.
+- Admins should have the ability to upload new products to the database.
+## 4.Product Categories:
+- The website should display different categories of products, such as clothing, accessories, footwear, etc.
+- Users should be able to browse products by category.
+## 5.Product Search:
+- Users should have the option to search for products using keywords or filters.
+- The search results should display relevant products based on the user's input.
+## 6.Product Management:
+- Admins should have the ability to manage products in the database.
+- They should be able to add, edit, and delete product information.
+## 7.Shopping Cart:
+- Users should be able to add products to their shopping cart.
+- They should be able to view the contents of their cart and update the quantities or remove items.
+## 8.Order Management:
+- Users should be able to place orders for the products in their shopping cart.
+- Admins should have the ability to manage and process orders.
+- Users should receive order confirmation and updates via email or notifications.
+## 9.Payment:
+- Users should be able to make payments for their orders.
+- The website should integrate a secure payment gateway to handle online transactions.
 
 # 2.Wireframe or screenshots of the system
 ## Sitemap:
