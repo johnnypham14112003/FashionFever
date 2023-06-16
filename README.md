@@ -7,11 +7,15 @@
 - Name: FashionFever.
 - Purpose: provide a place for people to consult and shop for new, strange, and fashionable outfits.
 - Users: man, woman
--	Features: Login, info about, upload product from Database to website, show Categories, search product, manage product, manage order,add to cart,payment.
+# Feature:
+- Login
+- Contact
+- upload product from Database to website
+- show Categories, search product, manage product, manage order,add to cart,payment.
 
 # 2.Wireframe or screenshots of the system
 ## Sitemap:
-![shopSiteMap](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/1d197868-ba7c-44f3-9bf5-6ecad3abec85)
+![shopSiteMap2](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/5a33c704-35e0-441c-ab79-c50e96be9450)
 
 -------------------------------------------------------------------------------------
 
