@@ -14,27 +14,42 @@
 
 ## Wireframe: 
 ### +Home: 
-![home1](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/cd61f622-81cb-4cb3-9dfa-47ea1ef31aad)
+![home](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/02c785d9-a475-4202-88e3-48cddb94c3b8)
+
+======================================================================================
+
+### +Bag
+![bag](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/b0248f53-8603-42b4-a993-bbdbec1f8cb5)
 
 ======================================================================================
 
 ### +Login
-![login](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/e0ef050a-3abd-430f-b616-f24fecd856b9)
+![login](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/22ca6627-3b24-4914-a8f8-741e8f96c43d)
+
+======================================================================================
+
+### +Sign up
+![signup](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/e812cc3a-9e43-4f5e-bbcc-9707e9bcdef6)
+
+======================================================================================
+
+### +Footer
+![footer](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/29f6c06b-5e53-4740-9b3c-8ff340d56765)
 
 ======================================================================================
 
 ### +About
-![about](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/2951e145-49d6-4871-a10b-4761d9a8f817)
+![About](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/61cfce8c-34df-48d2-b359-b00a7cc7c74a)
 
 ======================================================================================
 
 ### +Categories
-![categories](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/8a00b232-9e64-4b2b-b8a7-ca135897fbb9)
+![Categories](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/33e5f3e3-658e-4853-895b-1bcc2ac6aae9)
 
 ======================================================================================
 
 ### +Cart
-![bag](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/d5651aec-7c85-4ac5-bc78-e6f9948207c7)
+![checkout](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/ea6a8743-f406-4ba5-9e12-110d665908d4)
 
 ======================================================================================
 
