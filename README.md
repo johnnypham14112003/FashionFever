@@ -3,7 +3,7 @@
 - Lê Nguyễn Hoàng Phúc 
 - Phạm Huy Hoàng
 - Đoàn Võ Xuân Thư
-# 1.Requirement:
+# I.Requirement:
 ### 1.User Registration and Login:
 - Users should be able to create an account and register with FashionFever.
 - Users should be able to log in to their accounts with their credentials.
@@ -34,7 +34,7 @@
 - Users should be able to make payments for their orders.
 - The website should integrate a secure payment gateway to handle online transactions.
 
-# 2.Wireframe or screenshots of the system
+# II.Wireframe or screenshots of the system
 ## Sitemap:
 ![shopSiteMap2](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/5a33c704-35e0-441c-ab79-c50e96be9450)
 
@@ -93,7 +93,7 @@
 
 -------------------------------------------------------------------------------------
 
-# 3.Database design (Done)
+# III.Database design (Done)
 ## ERD:
 ![ppp](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/7b99e494-47bb-4a45-8923-45c5fd9c93ea)
 
