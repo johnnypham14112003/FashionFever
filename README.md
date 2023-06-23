@@ -4,6 +4,9 @@
 - Phạm Huy Hoàng
 - Đoàn Võ Xuân Thư
 # I.Requirement:
+### 0.Details
+- Name: Fashion Fever
+- Decribe: We offer a diverse collection of styles, ranging from dress shirts, t-shirts, and jackets to jeans, shorts, and dresses. The materials vary, including cotton, linen, denim, and more, providing comfort and style for every day.
 ### 1.User Registration and Login:
 - Users should be able to create an account and register with FashionFever.
 - Users should be able to log in to their accounts with their credentials.
