@@ -95,7 +95,8 @@
 
 # III.Database design (Done)
 ## ERD:
-![ppp](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/7b99e494-47bb-4a45-8923-45c5fd9c93ea)
+![Xt1 (1) drawio](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/6bc048d4-f7a6-41e3-a713-632994a66bf5)
+
 
 ======================================================================================
 
