@@ -4,7 +4,7 @@
 - Phạm Huy Hoàng
 - Đoàn Võ Xuân Thư
 # I.Requirement:
-### 0.Details
+## Details
 - Name: Fashion Fever
 - Decribe: We offer a diverse collection of styles, ranging from dress shirts, t-shirts, and jackets to jeans, shorts, and dresses. The materials vary, including cotton, linen, denim, and more, providing comfort and style for every day.
   
