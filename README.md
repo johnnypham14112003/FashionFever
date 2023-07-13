@@ -23,7 +23,7 @@
 - The website should display different categories of products, such as clothing, accessories, footwear, etc.
 - Users should be able to browse products by category.
 ### 5.Product Search:
-- Users should have the option to search for products using keywords or filters.
+- Users should have the option to search for products using keywords.
 - The search results should display relevant products based on the user's input.
 ### 6.Product Management:
 - Admins should have the ability to manage products in the database.
@@ -32,12 +32,9 @@
 - Users should be able to add products to their shopping cart.
 - They should be able to view the contents of their cart and update the quantities or remove items.
 ### 8.Order Management:
-- Users should be able to place orders for the products in their shopping cart.
 - Admins should have the ability to manage and process orders.
-- Users should receive order confirmation and updates via email or notifications.
 ### 9.Payment:
 - Users should be able to make payments for their orders.
-- The website should integrate a secure payment gateway to handle online transactions.
 
 # II.Wireframe or screenshots of the system
 ## Sitemap:
