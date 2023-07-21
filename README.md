@@ -136,6 +136,8 @@ Back-end: A server-side language like Node.js, Python, or Ruby to handle request
 Database: SQL (e.g., MySQL, PostgreSQL) or NoSQL (e.g., MongoDB) to store and manage the application's data.
 Web Server: Apache, Nginx, or other web servers to host the application and serve it to users.
 Version Control: Git for managing code and collaborating with a development team.
+![Main](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/133560614/2fae17d3-dfc1-4a0a-b7f9-3145223bcdb1)
+
 
 # 5. Conclusion and Discussion 
 ## Pros of the Application:
