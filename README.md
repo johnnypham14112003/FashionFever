@@ -84,8 +84,10 @@
 ======================================================================================
 
 ### +Product Management
-![manageProduct](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/00c3f7b5-f749-4757-921c-e6af44072817)
-![delete](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/705d7af4-828c-44fc-a214-d8aa5fd25f21)
+
+
+![product_manage](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/f2cd25ce-a35c-4bb6-8fd1-02adf4e1b0b5)
+![add_product](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/421fc085-d8ac-4a50-80d5-6a7110af8907)
 ![update](https://github.com/dunghuynh-teaching/prj301-se1726-08/assets/122954291/4bd92052-5b4e-4429-91b0-8d6b7567ec52)
 
 ======================================================================================
