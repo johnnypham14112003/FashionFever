@@ -1,0 +1,33 @@
+/* Tab */
+#Ord_tabs{
+    display: flex;
+    justify-content: flex-start;
+}
+.tab{
+    flex: 1;
+    list-style: none;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    max-width: 100px;
+    background-color: rgba(131, 206, 223, 0.5);
+}
+.tab.active{
+    flex: 1;
+    list-style: none;
+    background-color: rgb(101, 229, 44);
+}
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+main {
+    background-color: rgb(193, 201, 255);
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: -10px;
+}
